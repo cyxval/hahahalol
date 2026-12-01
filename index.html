@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d2d">
+  <meta name="description" content="Демонстрационный портал цифровых сервисов — интерактивная хоррор-сцена.">
+  <title>Единый портал цифровых сервисов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="portal" id="portal">
+    <div class="demo-ribbon"><span class="demo-dot"></span> Официальная цифровая платформ</div>
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <span><span class="utility-icon">◈</span> Официальная цифровая платформа</span>
+        <span class="system-status"><i></i> Все системы работают штатно</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Главная">
+          <span class="brand-seal" aria-hidden="true">
+            <svg viewBox="0 0 48 54" role="img"><path d="M24 2 43 9v15c0 13-8 22-19 28C13 46 5 37 5 24V9L24 2Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M24 10v29M13 19h22M16 29h16" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="18" r="4" fill="currentColor"/></svg>
+          </span>
+          <span class="brand-copy"><strong>ЕДИНЫЙ ПОРТАЛ</strong><small>ЦИФРОВЫХ ГОСУДАРСТВЕННЫХ СЕРВИСОВ</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#services">Услуги</a><a href="#about">О портале</a><a href="#news">Новости</a><a href="#contacts">Контакты</a>
+        </nav>
+        <div class="header-actions"><button class="accessibility" type="button" aria-label="Версия для слабовидящих">◐</button><button class="login-button" type="button" id="loginButton">Личный кабинет <span>↗</span></button></div>
+        <button class="mobile-menu" id="mobileMenu" aria-label="Открыть меню">☰</button>
+      </div>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-grid"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> ЦИФРОВОЕ ГОСУДАРСТВО · ДЕМО</div>
+          <h1>Государственные<br><em>сервисы</em> —<br>рядом.</h1>
+          <p class="hero-lead">Получайте информацию, находите нужные услуги и управляйте важными вопросами в одном цифровом пространстве.</p>
+          <div class="hero-buttons"><a class="primary-button" href="#services">Перейти к услугам <span>→</span></a><a class="text-button" href="#about">Как это работает <span>↓</span></a></div>
+          <div class="hero-meta"><span><b>24/7</b> доступ к сервисам</span><span class="meta-divider"></span><span><b>01</b> единое окно</span><span class="meta-divider"></span><span><b>100%</b> онлайн</span></div>
+        </div>
+        <div class="hero-card-wrap">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-card">
+            <div class="card-top"><span class="card-label">ЦИФРОВОЙ ПРОФИЛЬ</span><span class="secure-mark">● ЗАЩИЩЕНО</span></div>
+            <div class="profile-symbol"><svg viewBox="0 0 64 64"><circle cx="32" cy="21" r="11"/><path d="M11 55c2-12 10-18 21-18s19 6 21 18"/></svg></div>
+            <div class="profile-title">Ваши сервисы<br>в одном месте</div>
+            <p>Удобный доступ к информации и цифровым услугам.</p>
+            <div class="profile-line"></div>
+            <div class="profile-foot"><span>ЕДИНЫЙ ID</span><strong>•••• •••• 2048</strong></div>
+          </div>
+          <div class="floating-chip chip-a"><span>✓</span><div><b>Заявление готово</b><small>Статус обновлён</small></div></div>
+          <div class="floating-chip chip-b"><span>↗</span><div><b>Быстрый доступ</b><small>Все сервисы рядом</small></div></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>ПРОСТО · ПОНЯТНО · ДОСТУПНО</span><span>ПРОКРУТИТЕ, ЧТОБЫ УЗНАТЬ БОЛЬШЕ ↓</span></div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow dark-eyebrow"><span></span> ЦИФРОВЫЕ ВОЗМОЖНОСТИ</div><h2>Популярные <em>услуги</em></h2></div><a href="#about" class="all-link">Все направления <span>↗</span></a></div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon blue">▤</div><span class="service-number">01 / ДОКУМЕНТЫ</span><h3>Документы<br>и справки</h3><p>Информация и оформление основных документов.</p><a href="#about" aria-label="Подробнее о документах">↗</a></article>
+          <article class="service-card"><div class="service-icon gold">⌂</div><span class="service-number">02 / НЕДВИЖИМОСТЬ</span><h3>Жильё<br>и имущество</h3><p>Сведения, регистрация и полезные материалы.</p><a href="#about" aria-label="Подробнее о жилье">↗</a></article>
+          <article class="service-card"><div class="service-icon green">＋</div><span class="service-number">03 / ЗДОРОВЬЕ</span><h3>Здоровье<br>и поддержка</h3><p>Справочная информация о социальных услугах.</p><a href="#about" aria-label="Подробнее о здоровье">↗</a></article>
+          <article class="service-card"><div class="service-icon violet">▦</div><span class="service-number">04 / ОБРАЗОВАНИЕ</span><h3>Образование<br>и развитие</h3><p>Цифровые возможности для учёбы и семьи.</p><a href="#about" aria-label="Подробнее об образовании">↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="about"><div class="container info-inner"><div><div class="eyebrow"><span></span> ЕДИНОЕ ЦИФРОВОЕ ПРОСТРАНСТВО</div><h2>Меньше формальностей.<br><em>Больше возможностей.</em></h2></div><p>Демонстрационный интерфейс показывает, как может выглядеть современный портал: понятная навигация, прозрачные статусы и доступ к нужной информации из любой точки.</p><a href="#services" class="outline-button">Изучить возможности <span>→</span></a></div></section>
+
+    <section class="news-section" id="news"><div class="container news-inner"><div><div class="eyebrow dark-eyebrow"><span></span> ИНФОРМАЦИЯ</div><h2>Новости <em>портала</em></h2></div><div class="news-placeholder"><span class="news-date">ИНФОРМАЦИОННОЕ СООБЩЕНИЕ · 01</span><h3>Цифровые сервисы становятся ближе</h3><p>Следите за обновлениями демонстрационной платформы и новыми возможностями интерфейса.</p><span class="news-arrow">↗</span></div></div></section>
+
+    <footer id="contacts"><div class="container footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-seal"><svg viewBox="0 0 48 54"><path d="M24 2 43 9v15c0 13-8 22-19 28C13 46 5 37 5 24V9L24 2Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M24 10v29M13 19h22M16 29h16" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="18" r="4" fill="currentColor"/></svg></span><span class="brand-copy"><strong>ЕДИНЫЙ ПОРТАЛ</strong><small>ДЕМО-ВЕРСИЯ</small></span></a><div class="footer-note">Учебный интерактивный макет. Не является официальным государственным ресурсом.</div><span class="footer-copy">© 2026 · DIGITAL PORTAL DEMO</span></div></footer>
+  </main>
+
+  <div class="crack-layer" id="crackLayer" aria-hidden="true">
+    <svg viewBox="0 0 1600 1000" preserveAspectRatio="none">
+      <g class="crack-main"><path d="M790 510 720 420 660 390 610 300 540 260 515 190 450 150"/><path d="M720 420 760 350 740 280 780 210 760 130 790 70"/><path d="M720 420 640 455 590 520 500 545 450 620 360 665"/><path d="M760 350 850 310 900 230 980 205 1030 135 1120 100"/><path d="M790 510 870 465 930 405 1010 390 1080 320 1170 300 1240 230"/><path d="M870 465 890 540 960 600 980 685 1050 740 1070 830"/><path d="M790 510 750 590 710 665 720 750 670 820 650 900"/><path d="M930 405 1030 430 1100 480 1190 490 1260 550 1360 570"/><path d="M640 455 570 410 500 420 430 380 350 400"/><path d="M590 520 600 610 550 680 570 760 520 850"/><path d="M1030 430 1080 390 1120 390 1145 365"/><path d="M870 465 835 390 855 330 830 280"/><path d="M750 590 670 570 600 585 550 560"/></g>
+      <g class="crack-fine"><path d="M610 300 575 280 550 235"/><path d="M500 545 475 510 430 500"/><path d="M980 205 1010 170 1000 120"/><path d="M1080 320 1120 280 1170 270"/><path d="M960 600 930 650 940 700"/><path d="M720 750 755 790 740 850"/><path d="M1190 490 1230 460 1285 470"/><path d="M430 380 390 330 330 320"/><path d="M550 680 510 700 475 750"/><path d="M1145 365 1190 350 1220 315"/></g>
+    </svg>
+  </div>
+
+  <div class="intruder-scene" id="intruderScene" aria-hidden="true">
+    <div class="intruder-scanlines"></div>
+    <div class="intruder-label label-left">UNAUTHORIZED ACCESS<br><span>TRACE: UNKNOWN</span></div>
+    <div class="intruder-figure">
+      <svg viewBox="0 0 620 840" role="img" aria-label="Силуэт персонажа в маске">
+        <defs>
+          <linearGradient id="hood" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#252b34"/><stop offset=".48" stop-color="#080a0e"/><stop offset="1" stop-color="#171c23"/></linearGradient>
+          <linearGradient id="face" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fffdf5"/><stop offset="1" stop-color="#b9b8af"/></linearGradient>
+          <filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter>
+        </defs>
+        <ellipse cx="310" cy="810" rx="205" ry="22" fill="#000" opacity=".7" filter="url(#shadow)"/>
+        <path d="M70 840Q75 665 150 590L205 535 170 285Q150 95 310 48 470 95 450 285L415 535 470 590Q545 665 550 840Z" fill="url(#hood)" stroke="#343a42" stroke-width="5"/>
+        <path d="M176 260Q168 95 310 78 452 95 444 260L418 490Q390 575 310 592 230 575 202 490Z" fill="#07090d" stroke="#4a5058" stroke-width="5"/>
+        <path d="M211 250Q210 145 310 132 410 145 409 250L390 455Q370 520 310 540 250 520 230 455Z" fill="url(#face)" stroke="#d7d5ca" stroke-width="6"/>
+        <path d="M224 285Q258 260 290 284L270 316Q248 300 226 315Z" fill="#15171a"/><path d="M330 284Q362 260 396 285L394 315Q370 300 350 316Z" fill="#15171a"/>
+        <path d="M309 300 296 370 318 378" fill="none" stroke="#77776f" stroke-width="7" stroke-linecap="round"/>
+        <path d="M253 404Q310 430 367 404L350 453Q310 477 270 453Z" fill="#343330"/>
+        <path d="M276 426 285 446M294 430 300 452M313 431 313 454M332 429 326 452M349 424 339 446" stroke="#e1dfd4" stroke-width="5" stroke-linecap="round"/>
+        <path d="M204 495Q310 550 416 495L446 626Q310 690 174 626Z" fill="#080a0e"/>
+        <path d="M105 840Q110 660 205 590L245 840M515 840Q510 660 415 590L375 840" fill="#0a0d12"/>
+        <path d="M170 582 90 840M450 582 530 840" stroke="#414750" stroke-width="4" opacity=".5"/>
+      </svg>
+    </div>
+    <div class="intruder-message"><span class="message-kicker">SIGNAL FOUND · 00:00:01</span><div class="message-name">ANONYMOUS</div><div class="message-hello">HAHAHA ARMENIAN HACKERS<span class="cursor">_</span></div><p>МЫ УЖЕ ЗДЕСЬ.</p></div>
+    <div class="intruder-label label-right">NO FACE · NO NAME<br><span>WE ARE LEGION</span></div>
+  </div>
+
+  <div class="blackout" id="blackout" aria-hidden="true"><span class="blackout-noise"></span></div>
+  <div class="sr-only" id="sceneStatus" aria-live="assertive"></div>
+</body>
+</html>
